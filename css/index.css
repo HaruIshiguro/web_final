@@ -1,0 +1,292 @@
+@charset "utf-8";
+
+/* ------------------------
+   メイン画像
+-------------------------*/
+
+.first-view{
+    height:550px;
+
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("../images/top.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.first-view-text{
+
+    text-align:center;
+    color:#fff;
+
+}
+
+.first-view-text h2{
+
+    font-size:60px;
+    color:#ffd700;
+    margin-bottom:20px;
+
+}
+
+.first-view-text p{
+
+    font-size:22px;
+
+}
+
+/* ------------------------
+   説明
+-------------------------*/
+
+.lead{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:70px auto;
+
+    text-align:center;
+
+}
+
+.lead h2{
+
+    font-size:34px;
+    margin-bottom:20px;
+    color:#b30000;
+
+}
+
+/* ------------------------
+   店舗情報
+-------------------------*/
+
+.shop-info{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:70px auto;
+
+}
+
+.shop-info h2{
+
+    text-align:center;
+    margin-bottom:30px;
+    color:#b30000;
+    font-size:34px;
+
+}
+
+.shop-info table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+.shop-info th{
+
+    width:25%;
+
+    background:#4f83e3;
+    color:#fff;
+
+    padding:15px;
+
+}
+
+.shop-info td{
+
+    background:#eef3ff;
+
+    padding:15px;
+
+}
+
+.shop-info th,
+.shop-info td{
+
+    border:2px solid white;
+
+}
+
+/* ------------------------
+   スライダー
+-------------------------*/
+
+.slider-area{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:70px auto;
+
+}
+
+.slider-area h2{
+
+    text-align:center;
+    margin-bottom:30px;
+    color:#b30000;
+
+}
+
+.slider{
+
+    height:300px;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.slide{
+
+    display:none;
+
+    width:100%;
+    height:300px;
+
+    color:white;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:32px;
+    font-weight:bold;
+
+    background:linear-gradient(45deg,#b30000,#222);
+
+}
+
+.slide.active{
+
+    display:flex;
+
+}
+
+/* ------------------------
+   コンテンツ
+-------------------------*/
+
+.contents{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:70px auto;
+
+}
+
+.contents h2{
+
+    text-align:center;
+    color:#b30000;
+    margin-bottom:40px;
+
+}
+
+.content-list{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.content-list li{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+
+}
+
+.content-list h3{
+
+    margin-bottom:20px;
+
+    color:#b30000;
+
+}
+
+.content-list a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#b30000;
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+}
+
+.content-list a:hover{
+
+    background:#7f0000;
+
+}
+
+/* ------------------------
+   スマホ
+-------------------------*/
+
+@media(max-width:800px){
+
+.first-view{
+
+    height:350px;
+
+}
+
+.first-view-text h2{
+
+    font-size:38px;
+
+}
+
+.first-view-text p{
+
+    font-size:18px;
+
+}
+
+.content-list{
+
+    display:block;
+
+}
+
+.content-list li{
+
+    margin-bottom:30px;
+
+}
+
+.shop-info th,
+.shop-info td{
+
+    display:block;
+    width:100%;
+
+}
+
+}
